@@ -1,0 +1,2468 @@
+{
+ "meta": {
+  "compiled": "2026-12-18",
+  "sources": [
+   "https://www2.eecs.berkeley.edu/Faculty/Lists/CS/faculty.html",
+   "https://www2.eecs.berkeley.edu/Research/Areas/AI"
+  ],
+  "note": "Faculty names, titles and research areas come from Berkeley EECS faculty pages (Dec 2026). Summaries and paper blurbs are written by hand from well-known published work; verify on the PI's own page before reaching out.",
+  "rosters_checked": "2026-12-18"
+ },
+ "labs": [
+  {
+   "id": "abbeel",
+   "pi": "Pieter Abbeel",
+   "title": "Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Berkeley Robot Learning Lab",
+   "areas": [
+    "Robotics",
+    "Reinforcement Learning",
+    "Generative Models"
+   ],
+   "summary": "Deep reinforcement learning, imitation learning and generative models for robots that learn new skills from data.",
+   "keywords": "robot learning deep reinforcement learning imitation learning diffusion models generative models policy optimization manipulation",
+   "papers": [
+    {
+     "title": "Denoising Diffusion Probabilistic Models",
+     "year": 2020,
+     "blurb": "Showed diffusion models can produce high-quality images by learning to reverse a gradual noising process; a foundation of modern image generators."
+    },
+    {
+     "title": "Trust Region Policy Optimization",
+     "year": 2015,
+     "blurb": "A policy-gradient method that limits how far each update can move the policy, making deep RL training far more stable."
+    }
+   ],
+   "roster": {
+    "url": "https://people.eecs.berkeley.edu/~pabbeel/group.html",
+    "note": "Listed as current Ph.D. students on the group page."
+   },
+   "students": [
+    {
+     "name": "Arthur Allshire",
+     "url": "https://allshire.org/"
+    },
+    {
+     "name": "Kevin Frans",
+     "url": "https://kvfrans.com/"
+    },
+    {
+     "name": "Haoran Geng",
+     "url": "https://geng-haoran.github.io/"
+    },
+    {
+     "name": "Jakub (Kuba) Grudzien",
+     "url": "https://kubagrudzien.tech/"
+    },
+    {
+     "name": "Xiaoyu Huang"
+    },
+    {
+     "name": "Haozhe Jiang",
+     "url": "https://astro-eric.github.io/"
+    },
+    {
+     "name": "William Liang",
+     "url": "https://willjhliang.github.io/"
+    },
+    {
+     "name": "Qiayuan Liao",
+     "url": "https://qiayuanl.github.io/"
+    },
+    {
+     "name": "Enshu Liu"
+    },
+    {
+     "name": "Srinath Mahankali",
+     "url": "https://srinathm1359.github.io/"
+    },
+    {
+     "name": "Kwanyoung Park",
+     "url": "https://kwanyoungpark.github.io/"
+    },
+    {
+     "name": "Fred Shentu",
+     "url": "https://fredshentu.github.io/"
+    },
+    {
+     "name": "Himanshu Singh",
+     "url": "https://hgaurav2k.github.io/"
+    },
+    {
+     "name": "Ritvik Singh",
+     "url": "https://www.ritvik-singh.com/"
+    },
+    {
+     "name": "Alex Zhao-Heng Yin",
+     "url": "https://zhaohengyin.github.io/"
+    },
+    {
+     "name": "Yen-Jen Wang",
+     "url": "https://yenjen.me/"
+    },
+    {
+     "name": "Zihan Wang",
+     "url": "https://www.z1hanw.com/"
+    },
+    {
+     "name": "Kevin Zakka",
+     "url": "https://kzakka.com/"
+    }
+   ],
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining on the homepage. Try URAP, DARE, or emailing a PhD student whose work matches yours.",
+    "steps": [],
+    "links": [],
+    "avoid": [],
+    "signals": [],
+    "source": null,
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "levine",
+   "pi": "Sergey Levine",
+   "title": "Associate Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Robotic AI & Learning Lab (RAIL)",
+   "areas": [
+    "Robotics",
+    "Reinforcement Learning"
+   ],
+   "summary": "General-purpose learning algorithms for robots: offline RL, large robot foundation models and learning from real-world experience.",
+   "keywords": "reinforcement learning offline rl robotics robot foundation models vision language action manipulation navigation decision making",
+   "papers": [
+    {
+     "title": "Soft Actor-Critic",
+     "year": 2018,
+     "blurb": "An off-policy RL algorithm that maximizes reward plus entropy, giving sample-efficient and stable learning for continuous control."
+    },
+    {
+     "title": "Conservative Q-Learning for Offline Reinforcement Learning",
+     "year": 2020,
+     "blurb": "Learns policies purely from logged data by keeping value estimates pessimistic for actions the dataset never shows."
+    }
+   ],
+   "roster": {
+    "url": "https://rail.eecs.berkeley.edu/people.html",
+    "note": "Listed as current graduate students on the RAIL page (rotation students left out)."
+   },
+   "students": [
+    {
+     "name": "Pranav Atreya"
+    },
+    {
+     "name": "Jagdeep Bhatia"
+    },
+    {
+     "name": "James Bowden"
+    },
+    {
+     "name": "William Chen"
+    },
+    {
+     "name": "Kevin Frans"
+    },
+    {
+     "name": "Catherine Glossop"
+    },
+    {
+     "name": "Jakub Grudzien"
+    },
+    {
+     "name": "Joey Hong"
+    },
+    {
+     "name": "Rohin Manvi"
+    },
+    {
+     "name": "Vivek Myers"
+    },
+    {
+     "name": "Mitsuhiko Nakamoto"
+    },
+    {
+     "name": "Kai Nelson"
+    },
+    {
+     "name": "Seohong Park"
+    },
+    {
+     "name": "Kwanyoung Park"
+    },
+    {
+     "name": "Kyle Stachowicz"
+    },
+    {
+     "name": "Charles Xu"
+    },
+    {
+     "name": "Zhiyuan Paul Zhou"
+    }
+   ],
+   "join": {
+    "status": "undergrad",
+    "summary": "RAIL recruits undergrads at every class level, through a form plus an email.",
+    "steps": [
+     "Fill out the RAIL undergrad form (Berkeley login).",
+     "Also email Prof. Levine your resume and unofficial transcript.",
+     "Interviews usually happen at the start of the semester."
+    ],
+    "links": [
+     {
+      "label": "RAIL undergrad form",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeLiHfPYCI46i-zj294D7etG__iZG77WiFkXo2IroUOoVCOsQ/viewform?usp=sf_link"
+     },
+     {
+      "label": "RAIL contact page",
+      "url": "https://rail.eecs.berkeley.edu/contact.html"
+     }
+    ],
+    "avoid": [
+     "Don't email him about PhD or MS admissions; he can't reply."
+    ],
+    "signals": [
+     "Prefers an AI/ML background and strong grades",
+     "New students join every year"
+    ],
+    "source": "https://rail.eecs.berkeley.edu/contact.html",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "darrell",
+   "pi": "Trevor Darrell",
+   "title": "Professor in Residence",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "BAIR / Berkeley DeepDrive",
+   "areas": [
+    "Computer Vision",
+    "Multimodal"
+   ],
+   "summary": "Computer vision and multimodal learning, including vision-language models, domain adaptation and autonomous driving perception.",
+   "keywords": "computer vision vision language models multimodal domain adaptation autonomous driving perception segmentation",
+   "papers": [
+    {
+     "title": "Fully Convolutional Networks for Semantic Segmentation",
+     "year": 2015,
+     "blurb": "Turned image classifiers into networks that label every pixel, setting the template for modern segmentation models."
+    },
+    {
+     "title": "Rich Feature Hierarchies for Accurate Object Detection (R-CNN)",
+     "year": 2014,
+     "blurb": "Combined region proposals with CNN features and sharply improved object detection accuracy."
+    }
+   ],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining on the homepage. Try URAP, DARE, or emailing a PhD student whose work matches yours.",
+    "steps": [],
+    "links": [],
+    "avoid": [],
+    "signals": [],
+    "source": null,
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "malik",
+   "pi": "Jitendra Malik",
+   "title": "Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Malik Group",
+   "areas": [
+    "Computer Vision",
+    "Robotics"
+   ],
+   "summary": "Visual recognition, 3D understanding of people and scenes, and learning-based robot locomotion and manipulation.",
+   "keywords": "computer vision recognition 3d human pose video understanding legged locomotion sim to real robotics",
+   "papers": [
+    {
+     "title": "Normalized Cuts and Image Segmentation",
+     "year": 2000,
+     "blurb": "Framed segmentation as graph partitioning with a normalized cut criterion; one of the most cited vision papers."
+    },
+    {
+     "title": "Rich Feature Hierarchies for Accurate Object Detection (R-CNN)",
+     "year": 2014,
+     "blurb": "Showed CNN features transfer to object detection and launched the region-based detector family."
+    }
+   ],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "grad_only",
+    "summary": "Only a note telling prospective grad students to apply through the department, no need to contact him.",
+    "steps": [],
+    "links": [
+     {
+      "label": "EECS grad admissions",
+      "url": "https://eecs.berkeley.edu/academics/graduate/research-programs/admissions"
+     }
+    ],
+    "avoid": [],
+    "signals": [],
+    "source": "https://people.eecs.berkeley.edu/~malik/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "efros",
+   "pi": "Alexei (Alyosha) Efros",
+   "title": "Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Efros Group",
+   "areas": [
+    "Computer Vision",
+    "Graphics",
+    "Generative Models"
+   ],
+   "summary": "Data-driven computer vision and graphics, self-supervised learning and image synthesis.",
+   "keywords": "computer vision graphics self supervised learning image synthesis generative models visual data test time training",
+   "papers": [
+    {
+     "title": "Image-to-Image Translation with Conditional Adversarial Networks (pix2pix)",
+     "year": 2017,
+     "blurb": "A general conditional GAN that learns mappings such as sketches to photos from paired examples."
+    },
+    {
+     "title": "Unpaired Image-to-Image Translation (CycleGAN)",
+     "year": 2017,
+     "blurb": "Learns translations between image domains without paired data using a cycle-consistency loss."
+    }
+   ],
+   "roster": {
+    "url": "https://people.eecs.berkeley.edu/~efros/",
+    "note": "Listed as graduate students on his page."
+   },
+   "students": [
+    {
+     "name": "Donghoon Ahn",
+     "url": "https://sunovivid.github.io/"
+    },
+    {
+     "name": "Amil Dravid",
+     "url": "https://avdravid.github.io/"
+    },
+    {
+     "name": "Anne Harrington",
+     "url": "https://anneharrington.github.io/"
+    },
+    {
+     "name": "Konpat Preechakul",
+     "url": "https://konpat.me/"
+    },
+    {
+     "name": "Isabella Yu",
+     "url": "https://yukaryote.github.io/",
+     "note": "co-advised with Angjoo Kanazawa"
+    },
+    {
+     "name": "Renhao Wang",
+     "url": "https://renwang435.github.io/"
+    }
+   ],
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining on the homepage. Try URAP, DARE, or emailing a PhD student whose work matches yours.",
+    "steps": [],
+    "links": [],
+    "avoid": [],
+    "signals": [],
+    "source": null,
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "kanazawa",
+   "pi": "Angjoo Kanazawa",
+   "title": "Associate Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "KAIR Lab",
+   "areas": [
+    "Computer Vision",
+    "Graphics",
+    "3D"
+   ],
+   "summary": "3D perception of the dynamic world: reconstructing people, animals and scenes from images and video, and neural rendering.",
+   "keywords": "3d reconstruction neural rendering nerf gaussian splatting human mesh recovery video 4d graphics",
+   "papers": [
+    {
+     "title": "End-to-end Recovery of Human Shape and Pose (HMR)",
+     "year": 2018,
+     "blurb": "Predicts a full 3D body mesh from a single image, trained with an adversarial prior on realistic body shapes."
+    },
+    {
+     "title": "Nerfstudio: A Modular Framework for Neural Radiance Field Development",
+     "year": 2023,
+     "blurb": "An open-source framework that made NeRF research and deployment much easier to build on."
+    }
+   ],
+   "students": [
+    {
+     "name": "Isabella Yu",
+     "url": "https://yukaryote.github.io/",
+     "note": "co-advised, listed on Alexei (Alyosha) Efros's page"
+    }
+   ],
+   "roster": {
+    "url": "https://people.eecs.berkeley.edu/~efros/",
+    "note": "Co-advised students found on a collaborator's roster. Check the lab site for the full group."
+   },
+   "join": {
+    "status": "undergrad",
+    "summary": "Berkeley undergrads can email her directly, but there are course and experience expectations.",
+    "steps": [
+     "Email her your interests, resume and transcript.",
+     "Reach out to grad students whose projects match yours."
+    ],
+    "links": [
+     {
+      "label": "Her homepage",
+      "url": "https://people.eecs.berkeley.edu/~kanazawa/"
+     }
+    ],
+    "avoid": [
+     "Not taking visitors or non-Berkeley students right now.",
+     "Won't answer PhD-admissions emails."
+    ],
+    "signals": [
+     "Expects a solid engineering internship plus CS189 or CS182/282",
+     "Pluses: CS184, CS194-26, CS280, advanced math, Unity/Blender/Unreal, art or photography",
+     "Hires 1–2 PhD students a year"
+    ],
+    "source": "https://people.eecs.berkeley.edu/~kanazawa/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "ng",
+   "pi": "Ren Ng",
+   "title": "Associate Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Ng Group",
+   "areas": [
+    "Graphics",
+    "Computer Vision",
+    "3D"
+   ],
+   "summary": "Computational imaging, graphics and vision science, including neural scene representations and novel display and color perception work.",
+   "keywords": "graphics computational photography neural rendering nerf vision science imaging color perception",
+   "papers": [
+    {
+     "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
+     "year": 2020,
+     "blurb": "Represents a 3D scene as a neural network queried along camera rays, producing photorealistic novel views."
+    }
+   ],
+   "students": [
+    {
+     "name": "Hannah Doyle"
+    },
+    {
+     "name": "James Fong"
+    },
+    {
+     "name": "Atsunobu Kotani"
+    },
+    {
+     "name": "Jessica Lee"
+    }
+   ],
+   "roster": {
+    "url": "https://www2.eecs.berkeley.edu/Faculty/Homepages/yirenng.html",
+    "note": "Listed as PhD students on his EECS faculty page."
+   },
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining on his EECS page. He teaches CS 184, and his PhD students are listed there; try them or the Visual Computing Lab.",
+    "steps": [],
+    "links": [
+     {
+      "label": "Visual Computing Lab",
+      "url": "http://graphics.berkeley.edu/"
+     }
+    ],
+    "avoid": [],
+    "signals": [],
+    "source": "https://www2.eecs.berkeley.edu/Faculty/Homepages/yirenng.html",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "goldberg",
+   "pi": "Ken Goldberg",
+   "title": "Professor",
+   "dept": "EECS / IEOR",
+   "centers": [
+    "BAIR",
+    "CITRIS"
+   ],
+   "group": "AUTOLAB",
+   "areas": [
+    "Robotics",
+    "HCI"
+   ],
+   "summary": "Robot grasping and manipulation, deformable objects, automation and cloud robotics.",
+   "keywords": "robot grasping manipulation deformable objects cables fabric automation surgical robotics cloud robotics",
+   "papers": [
+    {
+     "title": "Dex-Net 2.0: Deep Learning to Plan Robust Grasps",
+     "year": 2017,
+     "blurb": "Trained grasp-quality networks on millions of synthetic point clouds to pick up unseen objects reliably."
+    }
+   ],
+   "roster": {
+    "url": "https://autolab.berkeley.edu/people",
+    "note": "Listed as graduate students on the AUTOLAB page."
+   },
+   "students": [
+    {
+     "name": "Alvin Zhu",
+     "url": "https://alvinzhu.org/"
+    },
+    {
+     "name": "Chung Min Kim"
+    },
+    {
+     "name": "Daniel Lee",
+     "url": "https://daniel-lee-user.github.io/"
+    },
+    {
+     "name": "Jaimyn Drake"
+    },
+    {
+     "name": "Justin Kerr",
+     "url": "https://kerrj.github.io"
+    },
+    {
+     "name": "Justin Yu",
+     "url": "https://uynitsuj.github.io"
+    },
+    {
+     "name": "Kush Hari",
+     "url": "https://kushtimusprime.github.io/"
+    },
+    {
+     "name": "Simeon Adebola"
+    },
+    {
+     "name": "Yolanda X. Zhu",
+     "url": "https://yolandaxzhu.com/"
+    }
+   ],
+   "join": {
+    "status": "none",
+    "summary": "AUTOLAB says it supports undergrads but posts no process. Try the contact page or a grad student.",
+    "steps": [],
+    "links": [
+     {
+      "label": "AUTOLAB contact",
+      "url": "https://autolab.berkeley.edu/contact.shtml"
+     }
+    ],
+    "avoid": [],
+    "signals": [],
+    "source": "https://autolab.berkeley.edu/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "dragan",
+   "pi": "Anca Dragan",
+   "title": "Associate Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR",
+    "CHAI"
+   ],
+   "group": "InterACT Lab",
+   "areas": [
+    "AI Safety",
+    "Robotics",
+    "HCI"
+   ],
+   "summary": "Human-AI interaction and alignment: learning what people want, reward specification and robots that coordinate with humans. Also works in industry AI safety, so check current availability.",
+   "keywords": "ai alignment human robot interaction reward learning preferences value alignment inverse reinforcement learning ai safety",
+   "papers": [
+    {
+     "title": "Inverse Reward Design",
+     "year": 2017,
+     "blurb": "Treats a designer's reward function as evidence about their true intent rather than ground truth, reducing reward misspecification."
+    },
+    {
+     "title": "Cooperative Inverse Reinforcement Learning",
+     "year": 2016,
+     "blurb": "Models alignment as a cooperative game where the AI is uncertain about the human's objective and must learn it."
+    }
+   ],
+   "roster": {
+    "url": "https://interact.berkeley.edu/people",
+    "note": "Listed as PhD students on the InterACT page."
+   },
+   "students": [
+    {
+     "name": "Jerry Zhi-Yang He",
+     "url": "http://herobotics.me/"
+    },
+    {
+     "name": "Micah Carroll",
+     "url": "https://micahcarroll.github.io/"
+    },
+    {
+     "name": "Jessy Lin",
+     "url": "https://jessylin.com"
+    },
+    {
+     "name": "Cassidy Laidlaw",
+     "url": "https://cassidylaidlaw.com"
+    },
+    {
+     "name": "Erik Jones",
+     "url": "https://people.eecs.berkeley.edu/~erjones"
+    },
+    {
+     "name": "Joey Hong",
+     "url": "https://jxihong.github.io/joeyhong/"
+    },
+    {
+     "name": "Vivek Myers",
+     "url": "https://vivekmyers.com/"
+    },
+    {
+     "name": "Eli Bronstein",
+     "url": "http://elibronstein.com/"
+    }
+   ],
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining on the homepage. Try URAP, DARE, or emailing a PhD student whose work matches yours.",
+    "steps": [],
+    "links": [],
+    "avoid": [],
+    "signals": [],
+    "source": null,
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "russell",
+   "pi": "Stuart J. Russell",
+   "title": "Professor",
+   "dept": "EECS",
+   "centers": [
+    "CHAI",
+    "BAIR"
+   ],
+   "group": "Center for Human-Compatible AI (CHAI)",
+   "areas": [
+    "AI Safety",
+    "Reinforcement Learning"
+   ],
+   "summary": "Provably beneficial AI: agents that are uncertain about human preferences, plus AI governance and probabilistic programming.",
+   "keywords": "ai safety alignment human compatible ai preferences assistance games ai governance probabilistic programming",
+   "papers": [
+    {
+     "title": "Cooperative Inverse Reinforcement Learning",
+     "year": 2016,
+     "blurb": "Introduced assistance games, the formal basis of CHAI's approach to aligning AI with uncertain human objectives."
+    },
+    {
+     "title": "Human Compatible (book)",
+     "year": 2019,
+     "blurb": "Argues for redesigning AI around uncertainty about human preferences instead of fixed objectives."
+    }
+   ],
+   "roster": {
+    "url": "https://humancompatible.ai/people",
+    "note": "CHAI graduate students advised by Russell."
+   },
+   "students": [
+    {
+     "name": "Anand Siththaranjan",
+     "note": "co-advised with Claire Tomlin"
+    },
+    {
+     "name": "Arnaud Fickinger"
+    },
+    {
+     "name": "Bhaskar Mishra"
+    },
+    {
+     "name": "Erik Jenner",
+     "url": "https://ejenner.com/"
+    },
+    {
+     "name": "Hanlin Zhu",
+     "url": "https://hanlinzhu.com/",
+     "note": "co-advised with Jiantao Jiao"
+    },
+    {
+     "name": "Johannes Treutlein",
+     "url": "http://johannestreutlein.com/"
+    },
+    {
+     "name": "Karim Abdel Sadek",
+     "url": "https://www.karimabdelsadek.com/"
+    },
+    {
+     "name": "Mark Bedaywi",
+     "url": "http://markbedaywi.ca",
+     "note": "co-advised with Nika Haghtalab"
+    },
+    {
+     "name": "Micah Carroll",
+     "url": "https://micahcarroll.github.io/",
+     "note": "co-advised with Anca Dragan"
+    },
+    {
+     "name": "Niklas Lauffer",
+     "url": "https://niklaslauffer.github.io/",
+     "note": "co-advised with Sanjit Seshia"
+    },
+    {
+     "name": "Rachel Freedman",
+     "url": "https://rachelfreedman.github.io/"
+    }
+   ],
+   "join": {
+    "status": "grad_only",
+    "summary": "PhD and intern pages say he can't reply to individual inquiries. Nothing for Berkeley undergrads; try CHAI.",
+    "steps": [
+     "Contact his assistant JP (listed on his homepage) for other matters."
+    ],
+    "links": [
+     {
+      "label": "PhD note",
+      "url": "https://people.eecs.berkeley.edu/~russell/phd.html"
+     },
+     {
+      "label": "CHAI",
+      "url": "https://humancompatible.ai/"
+     }
+    ],
+    "avoid": [
+     "Don't send messages describing your qualifications."
+    ],
+    "signals": [],
+    "source": "https://people.eecs.berkeley.edu/~russell/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "steinhardt",
+   "pi": "Jacob Steinhardt",
+   "title": "Associate Professor",
+   "dept": "Statistics / EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Steinhardt Group",
+   "areas": [
+    "AI Safety",
+    "NLP",
+    "ML Theory"
+   ],
+   "summary": "Making ML systems reliable and aligned: interpretability, robustness, evaluating and forecasting LLM capabilities. Also co-founder and CEO of Transluce, a nonprofit building tools to understand frontier AI, so check his current availability.",
+   "keywords": "ai safety interpretability mechanistic interpretability llm evaluation jailbreaks robustness forecasting alignment deception",
+   "papers": [
+    {
+     "title": "Measuring Massive Multitask Language Understanding (MMLU)",
+     "year": 2021,
+     "blurb": "A 57-subject benchmark that became a standard yardstick for language model knowledge."
+    },
+    {
+     "title": "Jailbroken: How Does LLM Safety Training Fail?",
+     "year": 2023,
+     "blurb": "Explains jailbreaks through competing objectives and mismatched generalization in safety training."
+    }
+   ],
+   "roster": {
+    "url": "https://jsteinhardt.stat.berkeley.edu/",
+    "note": "His page lists current Ph.D. students and postdocs together, and some may have graduated."
+   },
+   "students": [
+    {
+     "name": "Jean-Stanislas Denain",
+     "url": "http://jsdena.in/"
+    },
+    {
+     "name": "Alex Pan",
+     "url": "https://aypan17.github.io/"
+    },
+    {
+     "name": "Kayo Yin",
+     "url": "https://kayoyin.github.io/",
+     "note": "co-advised with Dan Klein"
+    },
+    {
+     "name": "Jiahai Feng",
+     "url": "https://jiahai-feng.github.io/",
+     "note": "co-advised with Stuart Russell"
+    },
+    {
+     "name": "Gabriel Mukobi",
+     "url": "https://gabrielmukobi.com/",
+     "note": "co-advised with Dawn Song"
+    },
+    {
+     "name": "Xinyan Hu",
+     "note": "co-advised with Michael Jordan"
+    },
+    {
+     "name": "Erik Jones",
+     "url": "http://people.eecs.berkeley.edu/~erjones/",
+     "note": "co-advised with Anca Dragan"
+    },
+    {
+     "name": "Meena Jagadeesan",
+     "url": "https://mjagadeesan.github.io/",
+     "note": "co-advised with Michael Jordan"
+    },
+    {
+     "name": "Ruiqi Zhong",
+     "url": "https://ruiqi-zhong.github.io/",
+     "note": "co-advised with Dan Klein"
+    }
+   ],
+   "join": {
+    "status": "undergrad",
+    "summary": "Has an undergraduate application form on his homepage.",
+    "steps": [
+     "Submit the undergraduate application form."
+    ],
+    "links": [
+     {
+      "label": "Undergrad application form",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf7Tg1XqkQzMuPE4FezeemDhR2EWnN0ayeZWyKM374PKhjmFA/viewform"
+     }
+    ],
+    "avoid": [],
+    "signals": [
+     "Looks for technically strong, broad-minded, creative and curious students"
+    ],
+    "source": "https://jsteinhardt.stat.berkeley.edu/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "haghtalab",
+   "pi": "Nika Haghtalab",
+   "title": "Associate Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Haghtalab Group",
+   "areas": [
+    "ML Theory",
+    "AI Safety"
+   ],
+   "summary": "Learning theory for strategic and societal settings: multi-objective learning, robustness and the foundations of trustworthy ML.",
+   "keywords": "learning theory game theory strategic learning robustness multi distribution learning llm safety jailbreaks economics",
+   "papers": [
+    {
+     "title": "Jailbroken: How Does LLM Safety Training Fail?",
+     "year": 2023,
+     "blurb": "Co-authored analysis of why safety-trained chat models can still be jailbroken."
+    }
+   ],
+   "roster": {
+    "url": "https://people.eecs.berkeley.edu/~nika/",
+    "note": "Listed as current graduate students on her page."
+   },
+   "students": [
+    {
+     "name": "Nivasini Ananthakrishnan",
+     "url": "https://nivasini.github.io/",
+     "note": "co-advised with Michael Jordan"
+    },
+    {
+     "name": "Mark Bedaywi",
+     "url": "https://markbedaywi.ca/",
+     "note": "co-advised with Stuart Russell"
+    },
+    {
+     "name": "Jessica Dai",
+     "url": "https://www.jessicad.ai/",
+     "note": "co-advised with Ben Recht"
+    },
+    {
+     "name": "Haozhe (Eric) Jiang",
+     "url": "https://astro-eric.github.io/",
+     "note": "co-advised with Jiantao Jiao"
+    },
+    {
+     "name": "Brian Lee",
+     "url": "https://sites.google.com/berkeley.edu/blee",
+     "note": "co-advised with Michael Jordan"
+    },
+    {
+     "name": "Kunhe Yang",
+     "url": "https://kunheyang.com/"
+    }
+   ],
+   "join": {
+    "status": "grad_only",
+    "summary": "Only PhD-admissions guidance; lists one current undergrad but no process.",
+    "steps": [],
+    "links": [
+     {
+      "label": "EECS grad admissions",
+      "url": "https://eecs.berkeley.edu/academics/graduate/research-programs/admissions"
+     }
+    ],
+    "avoid": [
+     "Can't respond to PhD-admissions emails."
+    ],
+    "signals": [
+     "Most years she takes new PhD students"
+    ],
+    "source": "https://people.eecs.berkeley.edu/~nika/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "song",
+   "pi": "Dawn Song",
+   "title": "Professor",
+   "dept": "EECS",
+   "centers": [
+    "RDI",
+    "BAIR"
+   ],
+   "group": "Berkeley RDI / Song Lab",
+   "areas": [
+    "AI Safety",
+    "Security & Privacy"
+   ],
+   "summary": "AI safety and security, trustworthy LLMs and agents, privacy and decentralized systems.",
+   "keywords": "ai security llm agents trustworthiness privacy adversarial machine learning interpretability agent safety blockchain",
+   "papers": [
+    {
+     "title": "DecodingTrust: A Comprehensive Assessment of Trustworthiness in GPT Models",
+     "year": 2023,
+     "blurb": "Evaluates GPT models across toxicity, bias, robustness, privacy, ethics and fairness."
+    },
+    {
+     "title": "The Secret Sharer: Measuring Unintended Neural Network Memorization",
+     "year": 2019,
+     "blurb": "Shows models can memorize and leak rare secrets from training data, and proposes a way to measure it."
+    }
+   ],
+   "students": [
+    {
+     "name": "Gabriel Mukobi",
+     "url": "https://gabrielmukobi.com/",
+     "note": "co-advised, listed on Jacob Steinhardt's page"
+    }
+   ],
+   "roster": {
+    "url": "https://jsteinhardt.stat.berkeley.edu/",
+    "note": "Co-advised students found on a collaborator's roster. Check the lab site for the full group."
+   },
+   "join": {
+    "status": "undergrad",
+    "summary": "Takes Berkeley undergrads on projects; apply through URAP and/or her lab form before emailing.",
+    "steps": [
+     "Apply through URAP, or fill out the lab form any time.",
+     "Email only after applying, or if asked to."
+    ],
+    "links": [
+     {
+      "label": "Lab interest form",
+      "url": "https://forms.gle/DiJLadYDcvSGx4Bv7"
+     },
+     {
+      "label": "URAP",
+      "url": "https://urapprojects.berkeley.edu/"
+     }
+    ],
+    "avoid": [
+     "Don't email her directly without applying first."
+    ],
+    "signals": [
+     "Usually expects a 3.7+ EECS/math GPA or deep relevant experience",
+     "Also hiring postdocs, research staff and interns"
+    ],
+    "source": "https://dawnsong.io/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "wagner",
+   "pi": "David Wagner",
+   "title": "Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Security Group",
+   "areas": [
+    "Security & Privacy",
+    "AI Safety"
+   ],
+   "summary": "Computer security, including adversarial ML, prompt injection defenses for LLM apps and secure systems.",
+   "keywords": "security adversarial examples prompt injection llm security software security web security",
+   "papers": [
+    {
+     "title": "Towards Evaluating the Robustness of Neural Networks",
+     "year": 2017,
+     "blurb": "Introduced the Carlini-Wagner attacks, which broke many proposed adversarial-example defenses."
+    }
+   ],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "undergrad",
+    "summary": "Berkeley-only undergrad research; he points students to ASTRA for AI security work.",
+    "steps": [
+     "Look at ASTRA for AI-security research.",
+     "If you email about undergrad research, attach your resume and unofficial transcript.",
+     "See his list of other opportunities."
+    ],
+    "links": [
+     {
+      "label": "ASTRA",
+      "url": "https://astra-orgx.github.io/"
+     },
+     {
+      "label": "Other opportunities",
+      "url": "https://people.eecs.berkeley.edu/~daw/intern.html"
+     }
+    ],
+    "avoid": [
+     "Asks for no emails written with an LLM's help.",
+     "No research spots for non-Berkeley or high school students."
+    ],
+    "signals": [
+     "Recruiting PhD students for 2026-27 in AI security and agent security"
+    ],
+    "source": "https://people.eecs.berkeley.edu/~daw/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "seshia",
+   "pi": "Sanjit A. Seshia",
+   "title": "Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Verified AI / Learn & Verify Group",
+   "areas": [
+    "Formal Methods",
+    "AI Safety",
+    "Robotics"
+   ],
+   "summary": "Formal methods for trustworthy AI and cyber-physical systems: verification, scenario-based testing and specification.",
+   "keywords": "formal methods verification verified ai cyber physical systems autonomous vehicles specification testing scenic",
+   "papers": [
+    {
+     "title": "Toward Verified Artificial Intelligence",
+     "year": 2022,
+     "blurb": "Lays out the challenges and principles for applying formal verification to AI-based systems."
+    },
+    {
+     "title": "Scenic: A Language for Scenario Specification",
+     "year": 2019,
+     "blurb": "A probabilistic programming language for generating test scenarios for autonomous systems."
+    }
+   ],
+   "students": [
+    {
+     "name": "Niklas Lauffer",
+     "url": "https://niklaslauffer.github.io/",
+     "note": "co-advised, listed on Stuart J. Russell's page"
+    }
+   ],
+   "roster": {
+    "url": "https://humancompatible.ai/people",
+    "note": "Co-advised students found on a collaborator's roster. Check the lab site for the full group."
+   },
+   "join": {
+    "status": "undergrad",
+    "summary": "Berkeley undergrads can come to office hours to ask about research.",
+    "steps": [
+     "Drop by office hours.",
+     "Skim his publications first to pick a topic."
+    ],
+    "links": [
+     {
+      "label": "Prospective students note",
+      "url": "https://people.eecs.berkeley.edu/~sseshia/prospective-students.html"
+     },
+     {
+      "label": "Publications",
+      "url": "https://people.eecs.berkeley.edu/~sseshia/pubs/pubs.html"
+     }
+    ],
+    "avoid": [
+     "Usually doesn't take non-Berkeley summer interns."
+    ],
+    "signals": [
+     "A couple of spots usually open each semester and summer",
+     "Wants a CS, EE or math background"
+    ],
+    "source": "https://people.eecs.berkeley.edu/~sseshia/prospective-students.html",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "klein",
+   "pi": "Dan Klein",
+   "title": "Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Berkeley NLP Group",
+   "areas": [
+    "NLP"
+   ],
+   "summary": "Natural language processing: language models, grounded language, parsing, translation and controllable generation.",
+   "keywords": "natural language processing language models parsing grounded language translation generation nlp",
+   "papers": [
+    {
+     "title": "Constituency Parsing with a Self-Attentive Encoder",
+     "year": 2018,
+     "blurb": "Brought self-attention to syntactic parsing and set state-of-the-art results."
+    },
+    {
+     "title": "Accurate Unlexicalized Parsing",
+     "year": 2003,
+     "blurb": "Showed simple grammar refinements could make unlexicalized parsers highly accurate."
+    }
+   ],
+   "students": [
+    {
+     "name": "Kayo Yin",
+     "url": "https://kayoyin.github.io/",
+     "note": "co-advised, listed on Jacob Steinhardt's page"
+    },
+    {
+     "name": "Ruiqi Zhong",
+     "url": "https://ruiqi-zhong.github.io/",
+     "note": "co-advised, listed on Jacob Steinhardt's page"
+    }
+   ],
+   "roster": {
+    "url": "https://jsteinhardt.stat.berkeley.edu/",
+    "note": "Co-advised students found on a collaborator's roster. Check the lab site for the full group."
+   },
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining on the homepage. Try URAP, DARE, or emailing a PhD student whose work matches yours.",
+    "steps": [],
+    "links": [],
+    "avoid": [],
+    "signals": [],
+    "source": null,
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "min",
+   "pi": "Sewon Min",
+   "title": "Assistant Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Berkeley NLP",
+   "areas": [
+    "NLP"
+   ],
+   "summary": "Language models and data: retrieval-augmented and nonparametric LMs, in-context learning and factuality.",
+   "keywords": "language models retrieval augmented in context learning factuality nonparametric data attribution nlp",
+   "papers": [
+    {
+     "title": "Rethinking the Role of Demonstrations in In-Context Learning",
+     "year": 2022,
+     "blurb": "Found that the format of in-context examples matters more than whether their labels are correct."
+    },
+    {
+     "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision",
+     "year": 2023,
+     "blurb": "Scores long generations by breaking them into atomic facts and checking each against a knowledge source."
+    }
+   ],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "undergrad",
+    "summary": "Berkeley undergrads follow a posted instructions doc (Berkeley login).",
+    "steps": [
+     "Read and follow her undergrad research instructions."
+    ],
+    "links": [
+     {
+      "label": "Undergrad instructions",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vQMZXJHP8wSo-F4K9FSpTgci0Eik8bKWLEZsYb5IPxPtSNrC1t7ypdJ9rVtLImDuR9EKOfqXMYptE40/pub"
+     },
+     {
+      "label": "CS 288 (spring)",
+      "url": "https://cal-cs288.github.io/sp27/"
+     }
+    ],
+    "avoid": [
+     "Read her guidance before emailing.",
+     "Not hosting visitors or remote interns."
+    ],
+    "signals": [
+     "Teaches CS 288 in spring and CS 294-288 in fall"
+    ],
+    "source": "https://www.sewonmin.com/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "suhr",
+   "pi": "Alane Suhr",
+   "title": "Assistant Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Berkeley NLP",
+   "areas": [
+    "NLP",
+    "Multimodal"
+   ],
+   "summary": "Grounded and interactive language: agents that follow instructions, learn from interaction and reason about the visual world.",
+   "keywords": "grounded language interaction instruction following agents multimodal vision language nlp human interaction",
+   "papers": [
+    {
+     "title": "A Corpus for Reasoning About Natural Language Grounded in Photographs (NLVR2)",
+     "year": 2019,
+     "blurb": "A benchmark for reasoning about sentences paired with real images."
+    }
+   ],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "closed",
+    "summary": "Not hiring undergrad researchers right now, but there's a form to register interest for future openings.",
+    "steps": [
+     "Fill out the interest form so you hear about future openings.",
+     "Read her FAQ before emailing anything."
+    ],
+    "links": [
+     {
+      "label": "Interest form",
+      "url": "https://forms.gle/5FP3fSyq8sdqw5zj8"
+     },
+     {
+      "label": "Her FAQ",
+      "url": "https://www.alanesuhr.com/faq.html"
+     }
+    ],
+    "avoid": [
+     "Don't email about anything the FAQ already answers; she won't reply.",
+     "Don't send automated or AI-agent emails.",
+     "No 1:1 meetings with prospective applicants."
+    ],
+    "signals": [
+     "Undergrads now take EECS 183; CS 288 is no longer open to undergrads"
+    ],
+    "source": "https://www.alanesuhr.com/faq.html",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "anumanchipalli",
+   "pi": "Gopala Krishna Anumanchipalli",
+   "title": "Assistant Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Berkeley Speech Group",
+   "areas": [
+    "Speech",
+    "ML for Health"
+   ],
+   "summary": "Spoken language processing and neuroscience: speech recognition and synthesis, and brain-computer interfaces that restore speech.",
+   "keywords": "speech recognition speech synthesis spoken language brain computer interface neuroscience audio health",
+   "papers": [
+    {
+     "title": "Speech Synthesis from Neural Decoding of Spoken Sentences",
+     "year": 2019,
+     "blurb": "Decoded brain activity into intelligible synthesized speech, a step toward speech neuroprostheses."
+    }
+   ],
+   "roster": {
+    "url": "https://people.eecs.berkeley.edu/~gopala/",
+    "note": "Listed as current PhD students on his page."
+   },
+   "students": [
+    {
+     "name": "Akshat Gupta",
+     "url": "https://akshat57.github.io/"
+    },
+    {
+     "name": "Alexander Metzger",
+     "url": "https://sandergi.com/"
+    },
+    {
+     "name": "Cheol Jun Cho",
+     "url": "https://cheoljun95.github.io/",
+     "note": "co-advised with Jack Gallant"
+    },
+    {
+     "name": "Kang-wook Kim",
+     "url": "https://kwkim.me/"
+    },
+    {
+     "name": "Nicholas Lee",
+     "note": "co-advised with Kurt Keutzer"
+    },
+    {
+     "name": "Peter Wu",
+     "url": "https://peter.onrender.com/"
+    },
+    {
+     "name": "Tingle Li",
+     "url": "https://tinglok.netlify.app/"
+    },
+    {
+     "name": "Yashaswini",
+     "url": "https://yashaswini278.github.io/",
+     "note": "co-advised with Jack Gallant"
+    },
+    {
+     "name": "Yisi Liu",
+     "url": "http://louis-liu.notion.site"
+    },
+    {
+     "name": "Tony Chae",
+     "url": "https://tonychae01.github.io/learning-by-doing/"
+    }
+   ],
+   "join": {
+    "status": "undergrad",
+    "summary": "Undergrads apply through a form.",
+    "steps": [
+     "Fill out the undergraduate form."
+    ],
+    "links": [
+     {
+      "label": "Undergrad form",
+      "url": "https://forms.gle/UQxuLorNP9uDj4ht6"
+     }
+    ],
+    "avoid": [
+     "He may not reply to every email; silence doesn't mean it went unread."
+    ],
+    "signals": [
+     "Takes at least one PhD student a year"
+    ],
+    "source": "https://people.eecs.berkeley.edu/~gopala/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "stoica",
+   "pi": "Ion Stoica",
+   "title": "Professor",
+   "dept": "EECS",
+   "centers": [
+    "Sky",
+    "BAIR"
+   ],
+   "group": "Sky Computing Lab",
+   "areas": [
+    "ML Systems",
+    "Systems"
+   ],
+   "summary": "Distributed systems and ML infrastructure: LLM serving, multi-cloud computing and large-scale data processing.",
+   "keywords": "distributed systems llm serving inference cloud computing sky computing ray spark ml systems scheduling",
+   "papers": [
+    {
+     "title": "Efficient Memory Management for LLM Serving with PagedAttention (vLLM)",
+     "year": 2023,
+     "blurb": "Pages the KV cache like OS virtual memory, greatly raising LLM serving throughput."
+    },
+    {
+     "title": "Ray: A Distributed Framework for Emerging AI Applications",
+     "year": 2018,
+     "blurb": "A general distributed execution engine for RL and other AI workloads, now widely used in industry."
+    }
+   ],
+   "roster": {
+    "url": "https://sky.cs.berkeley.edu/people/",
+    "note": "Sky Lab lists ~70 graduate researchers but not who advises whom. Check co-authors on recent papers."
+   },
+   "students": [],
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining on the homepage. Try URAP, DARE, or emailing a PhD student whose work matches yours.",
+    "steps": [],
+    "links": [],
+    "avoid": [],
+    "signals": [],
+    "source": null,
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "gonzalez",
+   "pi": "Joseph Gonzalez",
+   "title": "Associate Professor",
+   "dept": "EECS",
+   "centers": [
+    "Sky",
+    "BAIR"
+   ],
+   "group": "Sky Computing Lab / RISE",
+   "areas": [
+    "ML Systems",
+    "NLP"
+   ],
+   "summary": "Systems for ML and LLMs: serving, evaluation, tool-using agents and efficient training.",
+   "keywords": "ml systems llm serving evaluation chatbot arena tool use agents gorilla inference efficient training",
+   "papers": [
+    {
+     "title": "Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference",
+     "year": 2024,
+     "blurb": "Ranks LLMs from crowdsourced pairwise votes and became a widely watched leaderboard."
+    },
+    {
+     "title": "Gorilla: Large Language Model Connected with Massive APIs",
+     "year": 2023,
+     "blurb": "Fine-tunes an LLM to write accurate API calls and reduce hallucinated tool usage."
+    }
+   ],
+   "roster": {
+    "url": "https://sky.cs.berkeley.edu/people/",
+    "note": "Sky Lab lists ~70 graduate researchers but not who advises whom. Check co-authors on recent papers."
+   },
+   "students": [],
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining on the homepage. Try URAP, DARE, or emailing a PhD student whose work matches yours.",
+    "steps": [],
+    "links": [],
+    "avoid": [],
+    "signals": [],
+    "source": null,
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "zaharia",
+   "pi": "Matei Zaharia",
+   "title": "Associate Professor",
+   "dept": "EECS",
+   "centers": [
+    "Sky",
+    "BAIR"
+   ],
+   "group": "Sky Computing Lab",
+   "areas": [
+    "ML Systems",
+    "Databases",
+    "NLP"
+   ],
+   "summary": "Data and AI systems: compound AI systems, retrieval, LLM programming frameworks and large-scale data processing.",
+   "keywords": "data systems compound ai systems retrieval dspy colbert spark databases llm programming",
+   "papers": [
+    {
+     "title": "Resilient Distributed Datasets (Spark)",
+     "year": 2012,
+     "blurb": "The abstraction behind Apache Spark: fault-tolerant in-memory distributed computation."
+    },
+    {
+     "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+     "year": 2023,
+     "blurb": "Lets developers write LM pipelines as modules and automatically optimizes their prompts and weights."
+    }
+   ],
+   "roster": {
+    "url": "https://sky.cs.berkeley.edu/people/",
+    "note": "Sky Lab lists ~70 graduate researchers but not who advises whom. Check co-authors on recent papers."
+   },
+   "students": [],
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining on the homepage. Try URAP, DARE, or emailing a PhD student whose work matches yours.",
+    "steps": [],
+    "links": [],
+    "avoid": [],
+    "signals": [],
+    "source": null,
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "keutzer",
+   "pi": "Kurt Keutzer",
+   "title": "Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Berkeley Efficient AI",
+   "areas": [
+    "ML Systems",
+    "Architecture"
+   ],
+   "summary": "Efficient deep learning: quantization, model compression and fast inference for LLMs and vision models.",
+   "keywords": "efficient deep learning quantization compression inference kv cache llm efficiency hardware",
+   "papers": [
+    {
+     "title": "SqueezeNet",
+     "year": 2016,
+     "blurb": "Matched AlexNet accuracy with roughly 50x fewer parameters."
+    },
+    {
+     "title": "KVQuant: Towards 10 Million Context Length LLM Inference",
+     "year": 2024,
+     "blurb": "Quantizes the KV cache aggressively to enable very long context inference."
+    }
+   ],
+   "students": [
+    {
+     "name": "Nicholas Lee",
+     "note": "co-advised, listed on Gopala Krishna Anumanchipalli's page"
+    }
+   ],
+   "roster": {
+    "url": "https://people.eecs.berkeley.edu/~gopala/",
+    "note": "Co-advised students found on a collaborator's roster. Check the lab site for the full group."
+   },
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining on the homepage. Try URAP, DARE, or emailing a PhD student whose work matches yours.",
+    "steps": [],
+    "links": [],
+    "avoid": [],
+    "signals": [],
+    "source": null,
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "jordan",
+   "pi": "Michael Jordan",
+   "title": "Professor",
+   "dept": "EECS / Statistics",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "SAIL",
+   "areas": [
+    "ML Theory",
+    "Statistics"
+   ],
+   "summary": "Statistical machine learning, optimization, uncertainty quantification and the economics of learning systems.",
+   "keywords": "statistics machine learning theory optimization bayesian inference conformal prediction economics markets",
+   "papers": [
+    {
+     "title": "Latent Dirichlet Allocation",
+     "year": 2003,
+     "blurb": "A probabilistic topic model that became a standard tool for unsupervised text analysis."
+    }
+   ],
+   "students": [
+    {
+     "name": "Nivasini Ananthakrishnan",
+     "url": "https://nivasini.github.io/",
+     "note": "co-advised, listed on Nika Haghtalab's page"
+    },
+    {
+     "name": "Brian Lee",
+     "url": "https://sites.google.com/berkeley.edu/blee",
+     "note": "co-advised, listed on Nika Haghtalab's page"
+    },
+    {
+     "name": "Xinyan Hu",
+     "note": "co-advised, listed on Jacob Steinhardt's page"
+    },
+    {
+     "name": "Meena Jagadeesan",
+     "url": "https://mjagadeesan.github.io/",
+     "note": "co-advised, listed on Jacob Steinhardt's page"
+    }
+   ],
+   "roster": {
+    "url": "https://people.eecs.berkeley.edu/~nika/",
+    "note": "Co-advised students found on a collaborator's roster. Check the lab site for the full group."
+   },
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining on the homepage. Try URAP, DARE, or emailing a PhD student whose work matches yours.",
+    "steps": [],
+    "links": [],
+    "avoid": [],
+    "signals": [],
+    "source": null,
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "recht",
+   "pi": "Benjamin Recht",
+   "title": "Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Recht Group",
+   "areas": [
+    "ML Theory",
+    "Optimization"
+   ],
+   "summary": "Optimization, control and the empirical foundations of machine learning, including benchmarks and generalization.",
+   "keywords": "optimization control theory generalization benchmarks reproducibility machine learning theory",
+   "papers": [
+    {
+     "title": "Do ImageNet Classifiers Generalize to ImageNet?",
+     "year": 2019,
+     "blurb": "Rebuilt ImageNet test sets and found consistent accuracy drops, raising questions about benchmark overfitting."
+    },
+    {
+     "title": "Understanding Deep Learning Requires Rethinking Generalization",
+     "year": 2017,
+     "blurb": "Showed networks can fit random labels, challenging classical explanations of generalization."
+    }
+   ],
+   "students": [
+    {
+     "name": "Jessica Dai",
+     "url": "https://www.jessicad.ai/",
+     "note": "co-advised, listed on Nika Haghtalab's page"
+    }
+   ],
+   "roster": {
+    "url": "https://people.eecs.berkeley.edu/~nika/",
+    "note": "Co-advised students found on a collaborator's roster. Check the lab site for the full group."
+   },
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining on the homepage. Try URAP, DARE, or emailing a PhD student whose work matches yours.",
+    "steps": [],
+    "links": [],
+    "avoid": [],
+    "signals": [],
+    "source": null,
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "bartlett",
+   "pi": "Peter Bartlett",
+   "title": "Professor",
+   "dept": "EECS / Statistics",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Bartlett Group",
+   "areas": [
+    "ML Theory"
+   ],
+   "summary": "Statistical learning theory: generalization, overparameterization and theory of deep networks and transformers.",
+   "keywords": "learning theory generalization overparameterization deep learning theory transformers in context learning",
+   "papers": [
+    {
+     "title": "Benign Overfitting in Linear Regression",
+     "year": 2020,
+     "blurb": "Characterizes when fitting noisy data perfectly can still generalize well."
+    }
+   ],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "grad_only",
+    "summary": "Grad admissions go through the department.",
+    "steps": [],
+    "links": [
+     {
+      "label": "EECS grad admissions",
+      "url": "https://eecs.berkeley.edu/academics/graduate/research-programs/admissions"
+     }
+    ],
+    "avoid": [
+     "Can't supervise summer interns or reply to admission/internship emails."
+    ],
+    "signals": [],
+    "source": "https://www.stat.berkeley.edu/~bartlett/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "lee",
+   "pi": "Jason Lee",
+   "title": "Associate Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Lee Group",
+   "areas": [
+    "ML Theory",
+    "Optimization"
+   ],
+   "summary": "Theory of deep learning, representation learning, reinforcement learning and optimization.",
+   "keywords": "deep learning theory optimization representation learning reinforcement learning theory feature learning",
+   "papers": [
+    {
+     "title": "Gradient Descent Only Converges to Minimizers",
+     "year": 2016,
+     "blurb": "Proved gradient descent almost surely avoids strict saddle points."
+    }
+   ],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "grad_only",
+    "summary": "Recruiting PhD students and postdocs; nothing for undergrads. Current Berkeley PhD students can contact him directly.",
+    "steps": [],
+    "links": [
+     {
+      "label": "Homepage",
+      "url": "https://jasondlee88.github.io/"
+     }
+    ],
+    "avoid": [
+     "Emails from prospective students must include \"filter_student\" in the subject, or he won't see them."
+    ],
+    "signals": [
+     "Recruiting PhD students and postdocs"
+    ],
+    "source": "https://jasondlee88.github.io/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "mei",
+   "pi": "Song Mei",
+   "title": "Assistant Professor",
+   "dept": "Statistics / EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Mei Group",
+   "areas": [
+    "ML Theory"
+   ],
+   "summary": "Theory of neural networks, high-dimensional statistics and the mechanisms behind transformers and diffusion models.",
+   "keywords": "deep learning theory high dimensional statistics transformers diffusion models mean field",
+   "papers": [
+    {
+     "title": "A Mean Field View of the Landscape of Two-Layer Neural Networks",
+     "year": 2018,
+     "blurb": "Analyzes SGD training of wide two-layer networks as a distribution evolving in a mean-field limit."
+    }
+   ],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining on the homepage. Try URAP, DARE, or emailing a PhD student whose work matches yours.",
+    "steps": [],
+    "links": [],
+    "avoid": [],
+    "signals": [],
+    "source": null,
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "pierson",
+   "pi": "Emma Pierson",
+   "title": "Assistant Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Pierson Lab",
+   "areas": [
+    "ML for Health",
+    "Fairness"
+   ],
+   "summary": "Data science and ML for health and inequality, including fairness and LLMs for social science.",
+   "keywords": "health inequality fairness data science medical machine learning social science public health",
+   "papers": [
+    {
+     "title": "An Algorithmic Approach to Reducing Unexplained Pain Disparities",
+     "year": 2021,
+     "blurb": "Used deep learning on knee X-rays to explain pain gaps that standard radiologist grading missed."
+    }
+   ],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "undergrad",
+    "summary": "Says the group is always looking for researchers; Berkeley undergrads and master's students use a form.",
+    "steps": [
+     "Fill out the undergrad/master's form."
+    ],
+    "links": [
+     {
+      "label": "Interest form",
+      "url": "https://forms.gle/fvCatw87DAFs9MB8A"
+     },
+     {
+      "label": "Joining page",
+      "url": "https://people.eecs.berkeley.edu/~emmapierson/joining_our_group.html"
+     }
+    ],
+    "avoid": [
+     "She can't personally answer most applicant questions."
+    ],
+    "signals": [
+     "Recruiting PhD students to start Fall 2026"
+    ],
+    "source": "https://people.eecs.berkeley.edu/~emmapierson/joining_our_group.html",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "chang",
+   "pi": "Serina Chang",
+   "title": "Assistant Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Chang Group",
+   "areas": [
+    "ML for Health",
+    "Networks"
+   ],
+   "summary": "ML and network science for societal problems: human mobility, public health and simulating behavior with LLMs.",
+   "keywords": "network science mobility public health epidemiology llm simulation social systems graphs",
+   "papers": [
+    {
+     "title": "Mobility Network Models of COVID-19 Explain Inequities and Inform Reopening",
+     "year": 2021,
+     "blurb": "Modeled infection spread through mobility networks across US cities and how reopening choices matter."
+    }
+   ],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "undergrad",
+    "summary": "Hires Berkeley undergrad and master's RAs through a rolling form.",
+    "steps": [
+     "Fill out the RA form (Berkeley login).",
+     "Apply before the semester starts; openings are more likely then."
+    ],
+    "links": [
+     {
+      "label": "RA application form",
+      "url": "https://forms.gle/egAgfp7w2egaE5CF7"
+     }
+    ],
+    "avoid": [
+     "Usually can't work with non-Berkeley undergrads."
+    ],
+    "signals": [
+     "Rolling applications"
+    ],
+    "source": "https://serinachang5.github.io/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "listgarten",
+   "pi": "Jennifer Listgarten",
+   "title": "Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Listgarten Lab",
+   "areas": [
+    "Comp Bio"
+   ],
+   "summary": "Machine learning for biology: protein engineering, molecular design and statistical genetics.",
+   "keywords": "computational biology protein design molecular design genetics machine learning biology",
+   "papers": [
+    {
+     "title": "Conditioning by Adaptive Sampling for Robust Design",
+     "year": 2019,
+     "blurb": "A method for designing sequences such as proteins with desired properties while staying near reliable data."
+    }
+   ],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "unchecked",
+    "summary": "Her personal site blocks automated access, so this needs a manual check.",
+    "steps": [],
+    "links": [
+     {
+      "label": "Personal homepage",
+      "url": "http://www.jennifer.listgarten.com/"
+     }
+    ],
+    "avoid": [],
+    "signals": [],
+    "source": null,
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "krishnapriyan",
+   "pi": "Aditi Krishnapriyan",
+   "title": "Assistant Professor",
+   "dept": "EECS / Chem. Eng.",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Krishnapriyan Group",
+   "areas": [
+    "Scientific ML"
+   ],
+   "summary": "ML for science: physics-informed models, molecular simulation and machine-learned force fields.",
+   "keywords": "scientific machine learning physics informed neural networks molecular dynamics chemistry simulation climate",
+   "papers": [
+    {
+     "title": "Characterizing Possible Failure Modes in Physics-Informed Neural Networks",
+     "year": 2021,
+     "blurb": "Shows why PINNs often fail to train and proposes curriculum and sequence-to-sequence fixes."
+    }
+   ],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "undergrad",
+    "summary": "Undergrads apply through a form, and can also contact matching grad students.",
+    "steps": [
+     "Fill out the undergraduate application form.",
+     "Reach out to grad students whose work fits yours."
+    ],
+    "links": [
+     {
+      "label": "Undergrad form",
+      "url": "https://forms.gle/ocaK3VzhFUqVj71v7"
+     }
+    ],
+    "avoid": [],
+    "signals": [
+     "Takes PhD students every year"
+    ],
+    "source": "https://a1k12.github.io/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "popa",
+   "pi": "Raluca Ada Popa",
+   "title": "Associate Professor",
+   "dept": "EECS",
+   "centers": [
+    "Sky"
+   ],
+   "group": "Sky Lab / Security",
+   "areas": [
+    "Security & Privacy",
+    "Systems"
+   ],
+   "summary": "Secure systems: computing on encrypted data, secure collaborative learning and privacy-preserving systems.",
+   "keywords": "security privacy encrypted computation secure multiparty computation confidential computing systems",
+   "papers": [
+    {
+     "title": "CryptDB: Protecting Confidentiality with Encrypted Query Processing",
+     "year": 2011,
+     "blurb": "Runs SQL queries over encrypted data so a compromised database server can't read it."
+    }
+   ],
+   "roster": {
+    "url": "https://sky.cs.berkeley.edu/people/",
+    "note": "Sky Lab lists ~70 graduate researchers but not who advises whom. Check co-authors on recent papers."
+   },
+   "students": [],
+   "join": {
+    "status": "undergrad",
+    "summary": "Works with undergrads but posts no direct process; she founded DARE, which matches undergrads with EECS faculty.",
+    "steps": [
+     "Apply through DARE."
+    ],
+    "links": [
+     {
+      "label": "DARE",
+      "url": "https://dare.berkeley.edu"
+     }
+    ],
+    "avoid": [],
+    "signals": [
+     "Runs every year"
+    ],
+    "source": "https://people.eecs.berkeley.edu/~raluca/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "corrigan-gibbs",
+   "pi": "Henry Corrigan-Gibbs",
+   "title": "Associate Professor",
+   "dept": "EECS",
+   "centers": [],
+   "group": "Security / Theory",
+   "areas": [
+    "Security & Privacy",
+    "Crypto"
+   ],
+   "summary": "Applied cryptography and privacy: private information retrieval, private aggregate statistics and secure systems.",
+   "keywords": "cryptography privacy private information retrieval secure aggregation security systems",
+   "papers": [
+    {
+     "title": "Prio: Private, Robust, and Scalable Computation of Aggregate Statistics",
+     "year": 2017,
+     "blurb": "Collects aggregate statistics without servers learning individual inputs; used in real browser telemetry."
+    }
+   ],
+   "students": [
+    {
+     "name": "Shinwon Lee",
+     "url": "https://swlee.me/"
+    },
+    {
+     "name": "Ryan Lehmkuhl",
+     "url": "https://ryanleh.me/"
+    }
+   ],
+   "roster": {
+    "url": "https://people.eecs.berkeley.edu/~henrycg/",
+    "note": "Listed as current students on his homepage."
+   },
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining. His homepage lists two current PhD students; reaching out to them is your best bet.",
+    "steps": [],
+    "links": [
+     {
+      "label": "Homepage",
+      "url": "https://people.eecs.berkeley.edu/~henrycg/"
+     }
+    ],
+    "avoid": [],
+    "signals": [],
+    "source": "https://people.eecs.berkeley.edu/~henrycg/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "sen",
+   "pi": "Koushik Sen",
+   "title": "Professor",
+   "dept": "EECS",
+   "centers": [
+    "Sky"
+   ],
+   "group": "Programming Systems",
+   "areas": [
+    "Programming Languages",
+    "Security & Privacy"
+   ],
+   "summary": "Software testing and program analysis, including LLMs for code and automated bug finding.",
+   "keywords": "program analysis software testing concolic testing llms for code fuzzing programming languages",
+   "papers": [
+    {
+     "title": "CUTE: A Concolic Unit Testing Engine for C",
+     "year": 2005,
+     "blurb": "Popularized concolic testing, mixing concrete and symbolic execution to explore program paths."
+    }
+   ],
+   "roster": {
+    "url": "https://sky.cs.berkeley.edu/people/",
+    "note": "Sky Lab lists ~70 graduate researchers but not who advises whom. Check co-authors on recent papers."
+   },
+   "students": [],
+   "join": {
+    "status": "undergrad",
+    "summary": "Students already at Berkeley can email him or visit his office.",
+    "steps": [
+     "Read the FAQ on his homepage first.",
+     "Email or visit his office to discuss research.",
+     "For KISS Sorcar, try it and report what you built."
+    ],
+    "links": [
+     {
+      "label": "KISS Sorcar",
+      "url": "https://kisssorcar.github.io/"
+     },
+     {
+      "label": "Homepage + FAQ",
+      "url": "https://people.eecs.berkeley.edu/~ksen/"
+     }
+    ],
+    "avoid": [
+     "Usually doesn't take undergrad summer interns."
+    ],
+    "signals": [
+     "Looking for students to work on KISS Sorcar"
+    ],
+    "source": "https://people.eecs.berkeley.edu/~ksen/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "ratnasamy",
+   "pi": "Sylvia Ratnasamy",
+   "title": "Professor",
+   "dept": "EECS",
+   "centers": [
+    "Sky"
+   ],
+   "group": "NetSys Lab",
+   "areas": [
+    "Networking",
+    "Systems"
+   ],
+   "summary": "Networking and systems: network architecture, cloud networking and programmable infrastructure.",
+   "keywords": "networking network architecture cloud infrastructure systems software defined networking",
+   "papers": [
+    {
+     "title": "A Scalable Content-Addressable Network (CAN)",
+     "year": 2001,
+     "blurb": "One of the original distributed hash tables for peer-to-peer lookup."
+    }
+   ],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "undergrad",
+    "summary": "NetSys Lab posts general guidance: take systems classes, read recent papers, then contact a matching PhD student or faculty member.",
+    "steps": [
+     "Finish CS 61 series and ideally do well in CS 162 or another upper-division systems class.",
+     "Read a few recent NetSys papers.",
+     "Contact a PhD student or faculty member whose work fits."
+    ],
+    "links": [
+     {
+      "label": "NetSys join page",
+      "url": "https://netsys.cs.berkeley.edu/join"
+     },
+     {
+      "label": "NetSys people",
+      "url": "https://netsys.cs.berkeley.edu/people"
+     }
+    ],
+    "avoid": [],
+    "signals": [],
+    "source": "https://netsys.cs.berkeley.edu/join",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "crooks",
+   "pi": "Natacha Crooks",
+   "title": "Associate Professor",
+   "dept": "EECS",
+   "centers": [
+    "Sky"
+   ],
+   "group": "Sky Lab",
+   "areas": [
+    "Databases",
+    "Systems"
+   ],
+   "summary": "Distributed databases and systems: transactions, consistency, fault tolerance and trustworthy data systems.",
+   "keywords": "distributed systems databases transactions consistency byzantine fault tolerance storage",
+   "papers": [],
+   "roster": {
+    "url": "https://sky.cs.berkeley.edu/people/",
+    "note": "Sky Lab lists ~70 graduate researchers but not who advises whom. Check co-authors on recent papers."
+   },
+   "students": [],
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining on the homepage. Try URAP, DARE, or emailing a PhD student whose work matches yours.",
+    "steps": [],
+    "links": [],
+    "avoid": [],
+    "signals": [],
+    "source": null,
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "cheung",
+   "pi": "Alvin Cheung",
+   "title": "Professor",
+   "dept": "EECS",
+   "centers": [
+    "Sky"
+   ],
+   "group": "Programming Systems / DB",
+   "areas": [
+    "Databases",
+    "Programming Languages"
+   ],
+   "summary": "Programming systems and databases: program synthesis, compilers for data-intensive apps and LLMs for code.",
+   "keywords": "program synthesis compilers databases query optimization llms for code programming languages",
+   "papers": [],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "undergrad",
+    "summary": "Berkeley students who did well in CS 164, CS 182 or CS 186 can email him.",
+    "steps": [
+     "Email with the relevant classes you took, your resume and an unofficial transcript."
+    ],
+    "links": [
+     {
+      "label": "Homepage",
+      "url": "https://people.eecs.berkeley.edu/~akcheung/"
+     }
+    ],
+    "avoid": [],
+    "signals": [
+     "Strong grades in CS 164, 182 or 186"
+    ],
+    "source": "https://people.eecs.berkeley.edu/~akcheung/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "parameswaran",
+   "pi": "Aditya Parameswaran",
+   "title": "Associate Professor",
+   "dept": "EECS / I School",
+   "centers": [],
+   "group": "EPIC Data Lab",
+   "areas": [
+    "Databases",
+    "HCI"
+   ],
+   "summary": "Human-centered data systems: tools that help people analyze data, including LLM-powered data processing.",
+   "keywords": "data systems hci data science tools spreadsheets llm data processing visualization",
+   "papers": [],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "undergrad",
+    "summary": "Says the group is always looking for undergrads; apply through a form.",
+    "steps": [
+     "Fill out the MS/undergrad form."
+    ],
+    "links": [
+     {
+      "label": "Undergrad/MS form",
+      "url": "https://forms.gle/PkhLYRsANbZNCXBR8"
+     }
+    ],
+    "avoid": [
+     "Rarely works with students from outside Berkeley."
+    ],
+    "signals": [
+     "Always looking for postdocs, PhD, MS and undergrads"
+    ],
+    "source": "https://people.eecs.berkeley.edu/~adityagp/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "hartmann",
+   "pi": "Björn Hartmann",
+   "title": "Associate Professor",
+   "dept": "EECS",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Berkeley HCI",
+   "areas": [
+    "HCI"
+   ],
+   "summary": "Human-computer interaction: creativity tools, prototyping, and AI tools for design and education.",
+   "keywords": "hci human computer interaction design tools creativity prototyping education ai tools",
+   "papers": [],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "undergrad",
+    "summary": "Take the HCI course sequence first; top students can book office hours about research.",
+    "steps": [
+     "Start with CS160, then CS260B or CS294-84.",
+     "If you did very well, book office hours to ask about research."
+    ],
+    "links": [
+     {
+      "label": "Office hours sign-up",
+      "url": "https://calendly.com/bjoern-ucb"
+     },
+     {
+      "label": "Applicant advice",
+      "url": "https://people.eecs.berkeley.edu/~bjoern/advice/apply.html"
+     }
+    ],
+    "avoid": [
+     "Don't email him directly about applications."
+    ],
+    "signals": [
+     "Recommends the Berkeley Certificate in Design Innovation"
+    ],
+    "source": "https://people.eecs.berkeley.edu/~bjoern/",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "hearst",
+   "pi": "Marti Hearst",
+   "title": "Professor",
+   "dept": "I School / EECS",
+   "centers": [],
+   "group": "Berkeley HCI / I School",
+   "areas": [
+    "HCI",
+    "NLP"
+   ],
+   "summary": "Search interfaces, text analysis and visualization, and how people read and interact with language technology.",
+   "keywords": "hci search interfaces visualization text analysis nlp reading information retrieval",
+   "papers": [
+    {
+     "title": "Search User Interfaces (book)",
+     "year": 2009,
+     "blurb": "A widely used reference on designing search interfaces."
+    }
+   ],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "undergrad",
+    "summary": "No formal process, but undergrads in her group usually work with one of her PhD students, so read their work first.",
+    "steps": [
+     "Read her PhD students' recent work (listed on her research page).",
+     "Reach out to a PhD student whose project fits."
+    ],
+    "links": [
+     {
+      "label": "Advice page",
+      "url": "https://people.ischool.berkeley.edu/~hearst/advice.html"
+     },
+     {
+      "label": "Research + students",
+      "url": "https://people.ischool.berkeley.edu/~hearst/research.html"
+     }
+    ],
+    "avoid": [
+     "Not taking 5th-year master's students.",
+     "Usually won't meet prospective students who aren't admitted yet."
+    ],
+    "signals": [],
+    "source": "https://people.ischool.berkeley.edu/~hearst/advice.html",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "fletcher",
+   "pi": "Christopher Fletcher",
+   "title": "Associate Professor",
+   "dept": "EECS",
+   "centers": [],
+   "group": "Architecture & Security",
+   "areas": [
+    "Architecture",
+    "Security & Privacy"
+   ],
+   "summary": "Computer architecture and hardware security: side channels, speculative execution attacks and secure hardware.",
+   "keywords": "computer architecture hardware security side channels speculative execution secure processors",
+   "papers": [],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "grad_only",
+    "summary": "His EECS page says he's accepting students, but the link goes to grad admissions.",
+    "steps": [],
+    "links": [
+     {
+      "label": "EECS grad admissions",
+      "url": "https://eecs.berkeley.edu/academics/graduate/research-programs/admissions"
+     }
+    ],
+    "avoid": [],
+    "signals": [
+     "Accepting students"
+    ],
+    "source": "https://www2.eecs.berkeley.edu/Faculty/Homepages/cwfletcher.html",
+    "checked": "2026-12-18"
+   }
+  },
+  {
+   "id": "yala",
+   "pi": "Adam Yala",
+   "title": "Assistant Professor",
+   "dept": "EECS / Comp. Precision Health",
+   "centers": [
+    "BAIR"
+   ],
+   "group": "Yala Lab",
+   "areas": [
+    "ML for Health"
+   ],
+   "summary": "ML for clinical care: risk models from medical imaging and personalized screening.",
+   "keywords": "medical imaging clinical machine learning cancer risk prediction health",
+   "papers": [
+    {
+     "title": "Toward Robust Mammography-Based Models for Breast Cancer Risk (Mirai)",
+     "year": 2021,
+     "blurb": "A mammogram-based risk model validated across hospitals in several countries."
+    }
+   ],
+   "students": [],
+   "roster": null,
+   "join": {
+    "status": "none",
+    "summary": "Nothing posted about joining. His site lists current lab members, so try a PhD student there. He also co-founded a company (Voio), so check his availability.",
+    "steps": [],
+    "links": [
+     {
+      "label": "Lab site",
+      "url": "https://www.adamyala.org/"
+     }
+    ],
+    "avoid": [],
+    "signals": [],
+    "source": "https://www.adamyala.org/",
+    "checked": "2026-12-18"
+   }
+  }
+ ],
+ "ways_in": [
+  {
+   "name": "URAP",
+   "url": "https://urapprojects.berkeley.edu/",
+   "blurb": "Faculty-posted undergraduate research apprenticeships, listed each semester."
+  },
+  {
+   "name": "DARE",
+   "url": "https://eecs.berkeley.edu/resources/undergrads/undergraduate-research/",
+   "blurb": "EECS program where you can list up to five faculty you'd like to work with."
+  },
+  {
+   "name": "Cold email",
+   "url": "https://eecs.berkeley.edu/resources/undergrads/undergraduate-research/",
+   "blurb": "Email PhD students and postdocs on the lab page, not just the PI. Expect to follow up once."
+  }
+ ]
+}

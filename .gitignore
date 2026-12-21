@@ -1,0 +1,8 @@
+node_modules/
+.next/
+__pycache__/
+.pytest_cache/
+*.db
+.env
+next-env.d.ts
+tsconfig.tsbuildinfo

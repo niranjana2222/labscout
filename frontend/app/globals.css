@@ -1,0 +1,28 @@
+:root{--blue:#003262;--gold:#fdb515;--ink:#111827;--mute:#4b5563;--line:#e3e6ee;--card:#fff;--bg:#fff}
+@media(prefers-color-scheme:dark){:root{--ink:#e8ecf4;--mute:#a3adc2;--line:#25304a;--card:#121b2e;--bg:#0b1220}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3{line-height:1.1;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.hero{background:var(--blue);color:#fff;padding:28px 0}
+.hero h1{font-size:clamp(32px,6vw,48px)}.hero h1 span{color:var(--gold)}
+.hero form{margin-top:16px;display:grid;gap:10px}
+textarea,input,select{font:inherit;font-size:16px;border-radius:10px;border:1px solid var(--line);padding:10px 12px;background:var(--card);color:var(--ink)}
+.hero textarea{min-height:96px;color:#111;background:#fff;border:0}
+button{font:inherit;min-height:44px;border:0;border-radius:10px;padding:0 16px;cursor:pointer;background:var(--gold);color:#111;font-weight:600}
+.bar{display:flex;flex-wrap:wrap;gap:10px;padding:14px 0}
+.bar input{flex:1 1 240px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px;padding-bottom:40px}
+.lab{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.lab:hover{border-color:var(--gold)}
+.lab h3{font-size:22px}.muted{color:var(--mute);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:13px;padding:2px 9px;border-radius:999px;background:#eef2f8;color:#111}
+.meter{height:8px;border-radius:4px;background:var(--line);overflow:hidden;margin:8px 0 4px}.meter i{display:block;height:100%;background:var(--gold)}
+.paper{border-left:4px solid var(--gold);padding:2px 0 2px 12px;margin:10px 0}
+.email{width:100%;min-height:220px}
+.foot{background:var(--blue);color:#c9d7e8;padding:16px 20px;font-size:14px}
+.jb{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;margin:6px 0}
+.jb.undergrad{background:var(--gold);color:#111}.jb.closed{background:#fde4d2;color:#111}.jb.grad_only{background:#dbe6f3;color:#111}.jb.none,.jb.unchecked{background:#eef0f3;color:#4b5563}
+.join{border:2px solid var(--gold);border-radius:14px;padding:16px}.join h3{font-size:16px;margin-top:10px}
