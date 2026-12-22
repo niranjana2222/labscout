@@ -26,3 +26,32 @@ button{font:inherit;min-height:44px;border:0;border-radius:10px;padding:0 16px;c
 .jb{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;margin:6px 0}
 .jb.undergrad{background:var(--gold);color:#111}.jb.closed{background:#fde4d2;color:#111}.jb.grad_only{background:#dbe6f3;color:#111}.jb.none,.jb.unchecked{background:#eef0f3;color:#4b5563}
 .join{border:2px solid var(--gold);border-radius:14px;padding:16px}.join h3{font-size:16px;margin-top:10px}
+
+/* ---------- motion ---------- */
+/* Page-to-page: old page fades out and drifts up, new page fades in from slightly below. */
+::view-transition-old(.page-out){animation:page-out 160ms ease-in both}
+::view-transition-new(.page-in){animation:page-in 280ms cubic-bezier(.2,.7,.2,1) 60ms both}
+/* The PI name glides from its card into the lab page header. */
+::view-transition-group(.morph){animation-duration:380ms;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+@keyframes page-out{to{opacity:0;transform:translateY(-6px)}}
+@keyframes page-in{from{opacity:0;transform:translateY(10px)}}
+
+/* Cards cascade in on load and lift on hover. */
+.lab{animation:card-in 360ms cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*30ms);transition:transform 160ms ease,box-shadow 160ms ease,border-color 160ms ease}
+.lab:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,30,70,.12)}
+@keyframes card-in{from{opacity:0;transform:translateY(8px)}}
+button{transition:transform 120ms ease,filter 120ms ease}
+button:active{transform:scale(.97)}
+
+/* Loading skeleton */
+.sk{background:rgba(255,255,255,.22);border-radius:8px;animation:pulse 1.2s ease-in-out infinite}
+.sk.light{background:var(--line)}
+@keyframes pulse{50%{opacity:.45}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}
+}
+
+/* Keep the footer at the bottom so it doesn't jump while pages swap. */
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
+.page{flex:1 0 auto}

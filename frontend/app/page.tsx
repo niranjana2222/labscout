@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { ViewTransition, useEffect, useState } from "react";
 import Link from "next/link";
 import { JOIN_LABEL, getMeta, listLabs, matchLabs, type Lab, type Match, type Meta } from "@/lib/api";
 
@@ -32,7 +32,8 @@ export default function Home() {
   const top = matches?.[0]?.score || 1;
 
   return (
-    <>
+    <ViewTransition enter="page-in" exit="page-out" default="none">
+    <div>
       <header className="hero"><div className="wrap">
         <h1>Find your <span>Berkeley lab</span></h1>
         <p>{meta ? `${meta.lab_count} EECS research groups.` : "Loading labs…"} Match them to what you care about.</p>
@@ -64,9 +65,9 @@ export default function Home() {
         {err && <p role="alert">Couldn&apos;t reach the API ({err}). Is the backend running?</p>}
         <p className="muted">{shown.length} labs{matches ? ", ranked by match" : ""}</p>
         <div className="grid">
-          {shown.map(l => (
-            <Link key={l.id} href={`/labs/${l.id}`} className="lab">
-              <h3>{l.pi}</h3>
+          {shown.map((l, i) => (
+            <Link key={l.id} href={`/labs/${l.id}`} className="lab" style={{ "--i": Math.min(i, 12) } as React.CSSProperties}>
+              <ViewTransition name={`pi-${l.id}`} share="morph" default="none"><h3>{l.pi}</h3></ViewTransition>
               <span className={`jb ${l.join_status}`}>{JOIN_LABEL[l.join_status]}</span>
               <div className="muted">{l.group} · {l.dept}</div>
               {l.m && <>
@@ -79,6 +80,7 @@ export default function Home() {
           ))}
         </div>
       </main>
-    </>
+    </div>
+    </ViewTransition>
   );
 }

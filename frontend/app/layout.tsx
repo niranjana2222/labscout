@@ -10,7 +10,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <body>
-        {children}
+        <div className="page">{children}</div>
         <footer className="foot">
           Student-built, not affiliated with UC Berkeley. Check each lab&apos;s own site before reaching out.
         </footer>

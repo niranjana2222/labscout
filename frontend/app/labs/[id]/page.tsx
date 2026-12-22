@@ -1,3 +1,4 @@
+import { ViewTransition } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JOIN_LABEL, getLab } from "@/lib/api";
@@ -14,10 +15,11 @@ export default async function LabPage({ params }: { params: Promise<{ id: string
   const name = encodeURIComponent(lab.pi);
 
   return (
-    <>
+    <ViewTransition enter="page-in" exit="page-out" default="none">
+    <div>
       <header className="hero"><div className="wrap">
         <Link href="/" style={{ color: "#cfe0f3" }}>← All labs</Link>
-        <h1 style={{ marginTop: 10 }}>{lab.pi}</h1>
+        <ViewTransition name={`pi-${lab.id}`} share="morph" default="none"><h1 style={{ marginTop: 10 }}>{lab.pi}</h1></ViewTransition>
         <p>{lab.title} · {lab.dept} · {lab.group}</p>
       </div></header>
       <main className="wrap" style={{ maxWidth: 820, padding: "24px 20px 40px", display: "grid", gap: 24 }}>
@@ -82,6 +84,7 @@ export default async function LabPage({ params }: { params: Promise<{ id: string
           <CopyEmail text={lab.email_starter} />
         </section>
       </main>
-    </>
+    </div>
+    </ViewTransition>
   );
 }
