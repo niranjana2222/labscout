@@ -29,15 +29,15 @@ button{font:inherit;min-height:44px;border:0;border-radius:10px;padding:0 16px;c
 
 /* ---------- motion ---------- */
 /* Page-to-page: old page fades out and drifts up, new page fades in from slightly below. */
-::view-transition-old(.page-out){animation:page-out 160ms ease-in both}
-::view-transition-new(.page-in){animation:page-in 280ms cubic-bezier(.2,.7,.2,1) 60ms both}
+::view-transition-old(.page-out){animation:page-out 90ms ease-in both}
+::view-transition-new(.page-in){animation:page-in 150ms cubic-bezier(.2,.7,.2,1) both}
 /* The PI name glides from its card into the lab page header. */
-::view-transition-group(.morph){animation-duration:380ms;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
-@keyframes page-out{to{opacity:0;transform:translateY(-6px)}}
-@keyframes page-in{from{opacity:0;transform:translateY(10px)}}
+::view-transition-group(.morph){animation-duration:200ms;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+@keyframes page-out{to{opacity:0;transform:translateY(-3px)}}
+@keyframes page-in{from{opacity:0;transform:translateY(5px)}}
 
 /* Cards cascade in on load and lift on hover. */
-.lab{animation:card-in 360ms cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*30ms);transition:transform 160ms ease,box-shadow 160ms ease,border-color 160ms ease}
+.lab{animation:card-in 200ms cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0)*12ms);transition:transform 160ms ease,box-shadow 160ms ease,border-color 160ms ease}
 .lab:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,30,70,.12)}
 @keyframes card-in{from{opacity:0;transform:translateY(8px)}}
 button{transition:transform 120ms ease,filter 120ms ease}

@@ -42,15 +42,15 @@ export default async function LabPage({ params }: { params: Promise<{ id: string
           <p className="muted">{lab.join.source ? <>From <a href={lab.join.source} target="_blank" rel="noopener">their page</a>, checked {lab.join.checked}. Policies change each semester, so re-check before applying.</> : `Checked ${lab.join.checked}.`}</p>
         </section>}
 
-        <section>
+        {recent.length > 0 && <section>
           <h2>Recent papers</h2>
-          {recent.length ? recent.map(p => (
+          {recent.map(p => (
             <div key={p.title} className="paper">
               <b>{p.url ? <a href={p.url} target="_blank" rel="noopener">{p.title}</a> : p.title} {p.year && `(${p.year})`}</b>
               <div className="muted">{p.summary || "No abstract available."}</div>
             </div>
-          )) : <p className="muted">Not fetched yet. Run <code>python -m app.ingest refresh</code>.</p>}
-        </section>
+          ))}
+        </section>}
 
         {key.length > 0 && <section>
           <h2>Landmark papers</h2>
